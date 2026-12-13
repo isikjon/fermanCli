@@ -7,7 +7,7 @@ import { ProductType } from "../../types"
 import { getDefaultStoreQueue } from "../../utils/storePriority"
 
 const AUTH = { Authorization: "Bearer 7fe5aa1b7dcaa2f072ee8ced4ef18d32bd269fc0" }
-export const MOYSKLAD_TOKEN = "Bearer 7fe5aa1b7dcaa2f072ee8ced4ef18d32bd269fc0"
+export const MOYSKLAD_TOKEN = process.env.MOYSKLAD_TOKEN ?? ""
 const STOCK_REPORT_URL = "https://api.moysklad.ru/api/remap/1.2/report/stock/bystore"
 
 function hasImage(productId: string): boolean {

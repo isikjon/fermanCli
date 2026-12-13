@@ -1,6 +1,6 @@
 import axios from "axios"
 
-const apiKey = "666c13d171b01d80b04e590794a968b7"
+const apiKey = process.env.BONUS_API_KEY ?? ""
 
 export async function registerUser(phone: string, uuid: string) {
     return await axios.post(`https://bonus.kilbil.ru/load/addclient?h=${apiKey}`, {
